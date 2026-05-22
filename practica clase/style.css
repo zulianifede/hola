@@ -1,0 +1,84 @@
+
+body {
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image: url(pilot.jpg);
+    background-size: cover;
+    background-size: 1100px;
+    width: 1500px;
+
+    
+
+       
+}
+#contendor1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 40px;
+    color: blue;
+    text-align: center;
+    background-size: cover;
+    width: 800px;
+    height: 300px;
+    padding-top: 100px;
+    left: 50%;
+    transform: translateX(50%);
+
+    
+}
+
+#contenedor2 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    border: solid black;
+    color: white;
+    text-align: center;
+    width: 400px;
+    height: 200px;
+    background-image: url(green.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 50%;
+    top: 50px;
+    padding: 20px;
+    box-sizing: border-box;
+    overflow: hidden;
+    
+
+
+}
+
+#contenedor3{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    border: solid black;
+    color: white;
+    text-align: center;
+    width: 400px;
+    height: 200px;
+    background-image: url(green.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: absolute;
+    right: 20%;
+    top: 50px;
+    padding: 20px;
+    box-sizing: border-box;
+    overflow: hidden;
+    
+}
+
+
+
+#resultado2 {
+    color: white;
+    font-size: 20px;
+    width: 400px;
+    height: 200px;
+    background-image: url(images.jpg);
+    background-size: cover;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
